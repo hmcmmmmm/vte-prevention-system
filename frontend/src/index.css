@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(22, 119, 255, 0.08), transparent 32%),
+    radial-gradient(circle at 100% 100%, rgba(114, 46, 209, 0.08), transparent 34%),
+    #f5f7fb;
+}
+
+#root {
+  width: 100%;
+  color: #1f2937;
+}
+
+.logo {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1451b8;
+  border-bottom: 1px solid #f0f0f0;
+  letter-spacing: 0.5px;
+}
+
+.header {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 0 18px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1f2937;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.login-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f5ff 0%, #ffffff 55%, #f6ffed 100%);
+}
+
+.login-card {
+  width: 420px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+}
+
+.login-hero {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(22, 119, 255, 0.1), rgba(114, 46, 209, 0.08));
+}
+
+.login-hero-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1d39c4;
+}
+
+.login-hero-subtitle {
+  margin-top: 4px;
+  color: #595959;
+  font-size: 13px;
+}
+
+.login-role-pills {
+  margin-top: 8px;
+}
+
+.page-content {
+  padding-bottom: 16px;
+}
+
+.main-panel {
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(13, 23, 41, 0.06);
+  border: 1px solid #edf2ff;
+  overflow: hidden;
+}
+
+.main-panel .ant-card-head {
+  border-bottom: 1px solid #edf2ff;
+  background: linear-gradient(90deg, #fafcff 0%, #ffffff 50%, #fafcff 100%);
+  min-height: 56px;
+}
+
+.main-panel .ant-card-head-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.main-panel .ant-card-body {
+  padding: 18px;
+}
+
+.ant-table-tbody > tr.row-critical > td {
+  background: #fff2f0 !important;
+}
+
+.ant-table-tbody > tr.row-warning > td {
+  background: #fffbe6 !important;
+}
+
+.ant-table-tbody > tr.row-pending > td {
+  background: #e6f4ff !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #f0f5ff !important;
+}
+
+.ant-statistic-title {
+  font-size: 13px !important;
+  color: #4b5563 !important;
+}
+
+.ant-statistic-content {
+  font-size: 24px !important;
+  font-weight: 700;
+}
